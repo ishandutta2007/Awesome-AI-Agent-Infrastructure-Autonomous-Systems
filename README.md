@@ -114,6 +114,7 @@ Explore the most powerful open-source repositories powering autonomous agents, i
 | **[NVIDIA/NeMo-Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** | [![Stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers) | `Apache-2.0` | Programmable runtime rails enforcing safety, factual grounding, and execution constraints on autonomous agents. |
 | **[agiresearch/AIOS](https://github.com/agiresearch/AIOS)** | [![Stars](https://img.shields.io/github/stars/agiresearch/AIOS?style=social&color=white)](https://github.com/agiresearch/AIOS/stargazers) | `MIT` | LLM Agent Operating System provisioning kernel-level scheduling, memory context switching, and access controls. |
 | **[openlit/openlit](https://github.com/openlit/openlit)** | [![Stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers) | `Apache-2.0` | OpenTelemetry-native monitoring and cost management framework tracking GPU, token spend, and agent performance. |
+| **[ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel)** | [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers) | `MIT` | Self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing. |
 
 ---
 
